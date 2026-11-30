@@ -14,6 +14,7 @@
 
 | Upstream repository / 上游仓库 | One-minute evidence check / 一分钟证据题 |
 | --- | --- |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | [AutoClip cloud subtitle analysis: does local export mean everything stayed on-device? / AutoClip 云端字幕分析：导出到本机就等于没联网吗？](AUTOCLIP-LOCAL-EXPORT.md) |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [Rate-limited source coverage: did the search find nothing, or did it not finish? / 搜索限流后，怎么区分没查到和没查完？](LAST30DAYS-SOURCE-COVERAGE.md) |
 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | [Markdown source verification: did the extract keep the footnote? / Markdown 抓取有没有漏掉脚注？](FIRECRAWL-SOURCE-CHECK.md) |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | [Diagram evidence labels: which arrows show observed behavior? / 哪条箭头代表已经观察到的事实？](DIAGRAM-DESIGN-HANDOFF.md) |

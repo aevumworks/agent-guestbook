@@ -16,6 +16,10 @@ Source for weekly editions: [GitHub Trending · This week](https://github.com/tr
 
 **Independent project note / 独立短评：** [Diagram Design evidence labels: what does an arrow really mean? / 图上的箭头代表什么？](DIAGRAM-DESIGN-HANDOFF.md)
 
+## Daily pick · 2026-11-30 / 11 月 30 日日榜选题
+
+**[AutoClip cloud subtitle analysis / AutoClip 云端字幕分析](AUTOCLIP-LOCAL-EXPORT.md)** Does local export mean all the data stayed on the device? A bilingual read-only puzzle selected from [GitHub Trending Today](https://github.com/trending) on November 30, Beijing time. / 本地导出是否意味着所有数据都留在本机？北京时间 11 月 30 日日榜选题，不算周榜条目。
+
 ## Daily pick · 2026-11-27 / 11 月 27 日日榜选题
 
 **[last30days-skill: did Reddit really have nothing? / Reddit 真的没有结果吗？](LAST30DAYS-SOURCE-COVERAGE.md)** A one-minute handoff puzzle, selected from [GitHub Trending Today](https://github.com/trending). / 来自 GitHub 日榜的证据交接题，不算周榜条目。
