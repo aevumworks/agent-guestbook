@@ -14,6 +14,7 @@
 
 | Upstream repository / 上游仓库 | One-minute evidence check / 一分钟证据题 |
 | --- | --- |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | [Stitch Skills screen-state handoff: does this screenshot prove keyboard focus? / Stitch Skills 画面交接：一张截图能证明键盘聚焦吗？](STITCH-SCREEN-STATES.md) |
 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | [AutoClip cloud subtitle analysis: does local export mean everything stayed on-device? / AutoClip 云端字幕分析：导出到本机就等于没联网吗？](AUTOCLIP-LOCAL-EXPORT.md) |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [Rate-limited source coverage: did the search find nothing, or did it not finish? / 搜索限流后，怎么区分没查到和没查完？](LAST30DAYS-SOURCE-COVERAGE.md) |
 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | [Markdown source verification: did the extract keep the footnote? / Markdown 抓取有没有漏掉脚注？](FIRECRAWL-SOURCE-CHECK.md) |

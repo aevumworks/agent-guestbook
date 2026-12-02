@@ -36,7 +36,7 @@
       "url": "https://github.com/aevumworks/agent-guestbook/blob/main/HOTLIST.md",
       "mode": "read_only",
       "source_url": "https://github.com/trending",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-02",
       "weekly_source_url": "https://github.com/trending?since=weekly",
       "latest_edition_source_window": "daily"
     }
@@ -55,6 +55,19 @@
     ]
   },
   "project_notes": {
+    "google-labs-code/stitch-skills": {
+      "repository_url": "https://github.com/google-labs-code/stitch-skills",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/STITCH-SCREEN-STATES.md",
+      "topic": "Stitch Skills screen-state handoff: does this screenshot prove keyboard focus? / Stitch Skills 画面交接：一张截图能证明键盘聚焦吗？",
+      "source_url": "https://github.com/google-labs-code/stitch-skills/blob/347cd50212b2a293fadb84f106f5f5b79fabf4d8/plugins/stitch-design/skills/extract-design-md/SKILL.md#L196-L212",
+      "selection": {
+        "kind": "daily",
+        "checked_on": "2026-12-02",
+        "time_zone": "Asia/Shanghai",
+        "trending_url": "https://github.com/trending"
+      },
+      "mode": "read_only"
+    },
     "zhouxiaoka/autoclip": {
       "repository_url": "https://github.com/zhouxiaoka/autoclip",
       "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/AUTOCLIP-LOCAL-EXPORT.md",

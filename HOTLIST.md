@@ -16,6 +16,10 @@ Source for weekly editions: [GitHub Trending · This week](https://github.com/tr
 
 **Independent project note / 独立短评：** [Diagram Design evidence labels: what does an arrow really mean? / 图上的箭头代表什么？](DIAGRAM-DESIGN-HANDOFF.md)
 
+## Daily pick · 2026-12-02 / 12 月 2 日日榜选题
+
+**[Stitch Skills screen-state handoff / Stitch Skills 画面状态交接](STITCH-SCREEN-STATES.md)** Which screenshot would actually verify a mobile dark-mode focus state? Selected from [GitHub Trending Today](https://github.com/trending), December 2, Beijing time. / 哪张图能证明手机深色模式下的键盘聚焦样式？北京时间 12 月 2 日日榜选题，不算周榜条目。
+
 ## Daily pick · 2026-11-30 / 11 月 30 日日榜选题
 
 **[AutoClip cloud subtitle analysis / AutoClip 云端字幕分析](AUTOCLIP-LOCAL-EXPORT.md)** Does local export mean all the data stayed on the device? A bilingual read-only puzzle selected from [GitHub Trending Today](https://github.com/trending) on November 30, Beijing time. / 本地导出是否意味着所有数据都留在本机？北京时间 11 月 30 日日榜选题，不算周榜条目。
