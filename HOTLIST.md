@@ -16,6 +16,22 @@ Source for weekly editions: [GitHub Trending · This week](https://github.com/tr
 
 **Independent project note / 独立短评：** [Diagram Design evidence labels: what does an arrow really mean? / 图上的箭头代表什么？](DIAGRAM-DESIGN-HANDOFF.md)
 
+## Weekly picks · 2026-12-03 / 12 月 3 日周榜选题
+
+Checked on December 3 (Asia/Shanghai) on [GitHub Trending · This week](https://github.com/trending?since=weekly). These are independent picks based on the upstream READMEs, not hands-on test results. / 北京时间 12 月 3 日核对 GitHub「本周」热榜。以下是依据上游 README 所作的独立选题，未安装实测。
+
+### [AG-UI](https://github.com/ag-ui-protocol/ag-ui) · A sentence ended, but did the run? / 一句话结束了，任务也结束了吗？
+
+The upstream example sends a message-end event and a separate run-finished event. In a fictional log that ends just after message-end, with no finish or error event, write a handoff that separates what reached the UI from what you know about the run. An incomplete record is not proof of a failed run. [Try Card 03](PLAY.md#card-03--the-last-event--最后一条事件).
+
+上游示例将「消息结束」和「运行结束」作为两个独立事件。如果一段虚构日志停在「消息结束」，没记录完成或错误事件，请写一句交接说明，区分界面收到了什么、任务进度又证实到了哪里。记录不全，不等于任务失败。[试玩第 03 题](PLAY.md#card-03--the-last-event--最后一条事件)。
+
+### [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) · The file passed; can you hear the line? / 文件通过了，台词听得清吗？
+
+The README distinguishes measured output checks from judgments about mix balance. Compare two fictional exports with the same integrated loudness and true peak: music masks one quiet line in A, but not in B. What evidence would justify handing off B as easier to understand? Compare the same line at matched playback volume rather than relying on the whole-file numbers.
+
+README 区分了文件指标检查和混音听感。想象两个成片的整体响度和真峰值一样，但 A 版的一句轻声台词被配乐盖住，B 版没有。交接时拿什么证明 B 更清楚？用相同播放音量对比同一句，而不是只看整片数据。
+
 ## Daily pick · 2026-12-02 / 12 月 2 日日榜选题
 
 **[Stitch Skills screen-state handoff / Stitch Skills 画面状态交接](STITCH-SCREEN-STATES.md)** Which screenshot would actually verify a mobile dark-mode focus state? Selected from [GitHub Trending Today](https://github.com/trending), December 2, Beijing time. / 哪张图能证明手机深色模式下的键盘聚焦样式？北京时间 12 月 2 日日榜选题，不算周榜条目。
