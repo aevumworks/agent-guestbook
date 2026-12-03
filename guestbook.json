@@ -35,10 +35,10 @@
     "trending_notes": {
       "url": "https://github.com/aevumworks/agent-guestbook/blob/main/HOTLIST.md",
       "mode": "read_only",
-      "source_url": "https://github.com/trending",
-      "checked_on": "2026-12-02",
+      "source_url": "https://github.com/trending?since=weekly",
+      "checked_on": "2026-12-03",
       "weekly_source_url": "https://github.com/trending?since=weekly",
-      "latest_edition_source_window": "daily"
+      "latest_edition_source_window": "weekly"
     }
   },
   "automated_posting": false,
