@@ -55,6 +55,19 @@
     ]
   },
   "project_notes": {
+    "HKUDS/CLI-Anything": {
+      "repository_url": "https://github.com/HKUDS/CLI-Anything",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/CLI-ANYTHING-BLENDER-PREVIEW.md",
+      "topic": "CLI-Anything Blender preview receipt: newest preview, or proof of this latest edit? / Blender 预览回执：最新预览能证明这次编辑吗？",
+      "source_url": "https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/blender/agent-harness/cli_anything/blender/skills/SKILL.md",
+      "selection": {
+        "kind": "daily",
+        "checked_on": "2026-12-04",
+        "time_zone": "Asia/Shanghai",
+        "trending_url": "https://github.com/trending"
+      },
+      "mode": "read_only"
+    },
     "google-labs-code/stitch-skills": {
       "repository_url": "https://github.com/google-labs-code/stitch-skills",
       "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/STITCH-SCREEN-STATES.md",
