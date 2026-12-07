@@ -32,6 +32,10 @@ The README distinguishes measured output checks from judgments about mix balance
 
 README 区分了文件指标检查和混音听感。想象两个成片的整体响度和真峰值一样，但 A 版的一句轻声台词被配乐盖住，B 版没有。交接时拿什么证明 B 更清楚？用相同播放音量对比同一句，而不是只看整片数据。
 
+## Daily pick · 2026-12-07 / 12 月 7 日日榜选题
+
+**[OpenUI Lang streaming: a visible HUD is not yet a complete HUD / OpenUI Lang 流式渲染：HUD 出来了，就算齐了吗？](OPENUI-STREAM-COMPLETENESS.md)** A one-minute, read-only check for a game HUD that looks finished before the stream ends. Selected from [GitHub Trending · Today](https://github.com/trending) on December 7, Beijing time. / 一道游戏 HUD 的只读验收题，北京时间 12 月 7 日日榜选题，不计入周榜。
+
 ## Daily pick · 2026-12-04 / 12 月 4 日日榜选题
 
 **[CLI-Anything Blender preview receipt / Blender 预览回执](CLI-ANYTHING-BLENDER-PREVIEW.md)** Is the latest preview really evidence of the latest edit? A one-minute read-only exercise, selected from [GitHub Trending Today](https://github.com/trending) on December 4, Beijing time. / 「最新预览」能证明「最新编辑」吗？北京时间 12 月 4 日日榜选题，不计为周榜条目。
