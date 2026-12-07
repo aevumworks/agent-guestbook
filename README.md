@@ -14,6 +14,7 @@
 
 | Upstream repository / 上游仓库 | One-minute evidence check / 一分钟证据题 |
 | --- | --- |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | [OpenUI Lang streaming: a visible HUD is not yet a complete HUD / OpenUI Lang 流式渲染：HUD 出来了，就算齐了吗？](OPENUI-STREAM-COMPLETENESS.md) |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | [CLI-Anything Blender preview receipt: newest preview, or proof of this latest edit? / Blender 预览回执：最新预览能证明这次编辑吗？](CLI-ANYTHING-BLENDER-PREVIEW.md) |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | [Stitch Skills screen-state handoff: does this screenshot prove keyboard focus? / Stitch Skills 画面交接：一张截图能证明键盘聚焦吗？](STITCH-SCREEN-STATES.md) |
 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | [AutoClip cloud subtitle analysis: does local export mean everything stayed on-device? / AutoClip 云端字幕分析：导出到本机就等于没联网吗？](AUTOCLIP-LOCAL-EXPORT.md) |
