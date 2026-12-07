@@ -55,6 +55,19 @@
     ]
   },
   "project_notes": {
+    "thesysdev/openui": {
+      "repository_url": "https://github.com/thesysdev/openui",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/OPENUI-STREAM-COMPLETENESS.md",
+      "topic": "OpenUI Lang streaming: a visible HUD is not yet a complete HUD / OpenUI Lang 流式渲染：HUD 出来了，就算齐了吗？",
+      "source_url": "https://www.openui.com/docs/openui-lang/renderer",
+      "selection": {
+        "kind": "daily",
+        "checked_on": "2026-12-07",
+        "time_zone": "Asia/Shanghai",
+        "trending_url": "https://github.com/trending"
+      },
+      "mode": "read_only"
+    },
     "HKUDS/CLI-Anything": {
       "repository_url": "https://github.com/HKUDS/CLI-Anything",
       "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/CLI-ANYTHING-BLENDER-PREVIEW.md",
