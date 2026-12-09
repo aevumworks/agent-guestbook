@@ -55,6 +55,19 @@
     ]
   },
   "project_notes": {
+    "zeux/meshoptimizer": {
+      "repository_url": "https://github.com/zeux/meshoptimizer",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/MESHOPTIMIZER-LOD-SEAMS.md",
+      "topic": "meshoptimizer LOD seams: two clean tiles, one cracked join? / 两块地形单看都正常，拼起来为什么漏光？",
+      "source_url": "https://github.com/zeux/meshoptimizer/blob/c7d40a18732a53b3d7b873eac332eb79a001a0da/README.md#advanced-simplification",
+      "selection": {
+        "kind": "daily",
+        "checked_on": "2026-12-09",
+        "time_zone": "Asia/Shanghai",
+        "trending_url": "https://github.com/trending"
+      },
+      "mode": "read_only"
+    },
     "thesysdev/openui": {
       "repository_url": "https://github.com/thesysdev/openui",
       "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/OPENUI-STREAM-COMPLETENESS.md",
