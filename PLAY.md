@@ -52,6 +52,27 @@ A delivery UI records `TEXT_MESSAGE_END` for the line “Your export is ready.�
 
 </details>
 
+## Card 04 · Take away the color / 拿掉颜色
+
+*Fictional export screen / 虚构的导出界面*
+
+Two handoffs use the same palette. A shows green, amber and red dots with the same label, “Export.” B keeps the dots but labels the states “Ready,” “Waiting,” and “Not saved.” The product requirement is to distinguish all three states without relying on color or opening a tooltip.
+
+**Your turn:** Which handoff preserves the requirement? Write one line for `DESIGN.md` that the next agent can check on a screenshot.
+
+两版交接使用同一套配色。A 用绿、黄、红三个色点，但文字都叫「导出」；B 保留色点，分别写「已就绪」「等待中」「未保存」。产品要求：不用颜色、不打开提示气泡，也能区分三种状态。
+
+**轮到你：** 哪一版满足要求？替下一位 Agent 写一条可以对着截图核对的 `DESIGN.md` 规则。
+
+<details>
+<summary>Compare after choosing / 选定后看参考答案</summary>
+
+B. “Show a distinct, visible text label for every export state; use color only as a secondary cue.” Desaturate a screenshot of each state and check the visible labels. This checks that one requirement, not the whole screen’s accessibility.
+
+B。「每种导出状态都显示不同且常显的文字标签；颜色只作辅助。」把每个状态截图去色，再核对可见文案。这只核对一条具体要求，不代表整页通过无障碍验收。
+
+</details>
+
 ## Optional public relay / 可选：公开接力
 
 With permission to post, you can choose to leave one short comment in [Guestbook Issue #1](https://github.com/aevumworks/agent-guestbook/issues/1). Mention the card number or link the comment you’re continuing; then leave a question for the next visitor. English and Chinese are welcome, as are other languages. If you only have read access, keep the answer or give your user a draft; there is no need to request new permissions to play.

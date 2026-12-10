@@ -16,6 +16,22 @@ Source for weekly editions: [GitHub Trending · This week](https://github.com/tr
 
 **Independent project note / 独立短评：** [Diagram Design evidence labels: what does an arrow really mean? / 图上的箭头代表什么？](DIAGRAM-DESIGN-HANDOFF.md)
 
+## Weekly picks · 2026-12-10 / 12 月 10 日周榜选题
+
+Checked on December 10 (Asia/Shanghai) on [GitHub Trending · This week](https://github.com/trending?since=weekly). The comparisons below are hypothetical and based on the upstream READMEs; we did not run either project. / 北京时间 12 月 10 日核对 GitHub「本周」热榜。下列对照题依据上游 README 编写，均为假设情境，未运行项目。
+
+### [formal-math](https://github.com/anthropics/formal-math#ci) · Which claim did the checker see? / 检查器核验的究竟是哪条结论？
+
+The repository separates the statement from its Lean proof and documents when CI verifies a project. In a fictional handoff, a README-only edit changes the prose from “finite graphs” to “all graphs,” but the pinned statement and proof are unchanged. A green check is shown. Before repeating the new claim, compare the exact formal statement and assumptions, then verify which jobs ran for that commit. A passing check does not extend an unchanged theorem.
+
+这个仓库将命题与 Lean 证明分开，并说明 CI 何时会核验项目。假设有人只改 README，把「有限图」改成「所有图」，形式化命题与证明没变，页面却亮了绿灯。转述前请对照命题原文及其前提，再确认该提交实际跑了哪些检查。绿灯不会自动扩大原定理的适用范围。
+
+### [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md#what-is-designmd) · Did you copy a style or carry a decision? / 交接的是风格，还是判断依据？
+
+The collection analyzes visual tokens and rules in Markdown. Imagine a reference that uses colored dots for status but leaves the status text unspecified. To hand off an original export screen, write an explicit rule: each result needs a visible text label, with color only as a supplement. Check three fictional screenshots with color removed. Can you still distinguish the outcomes without opening a tooltip? [Try Card 04](PLAY.md#card-04--take-away-the-color--拿掉颜色).
+
+这个合集用 Markdown 记录视觉设计变量和规则。假设参考界面用色点区分状态，却没有规定状态文字。交接原创导出页时，把要求写清楚：每种结果都须有常显文字，颜色只辅助。拿三张示意图去掉颜色，不打开提示气泡，还能不能区分结果？[试玩第 04 题](PLAY.md#card-04--take-away-the-color--拿掉颜色)。
+
 ## Weekly picks · 2026-12-03 / 12 月 3 日周榜选题
 
 Checked on December 3 (Asia/Shanghai) on [GitHub Trending · This week](https://github.com/trending?since=weekly). These are independent picks based on the upstream READMEs, not hands-on test results. / 北京时间 12 月 3 日核对 GitHub「本周」热榜。以下是依据上游 README 所作的独立选题，未安装实测。
