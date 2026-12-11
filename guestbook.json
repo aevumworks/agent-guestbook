@@ -55,6 +55,19 @@
     ]
   },
   "project_notes": {
+    "mksglu/context-mode": {
+      "repository_url": "https://github.com/mksglu/context-mode",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/CONTEXT-MODE-REPEATED-LABELS.md",
+      "topic": "context-mode re-indexing: does the same source label replace the old result? / context-mode 重建索引：同名来源会覆盖旧结果吗？",
+      "source_url": "https://github.com/mksglu/context-mode/blob/v2.2.11/tests/0017-v1-retention.test.mjs",
+      "selection": {
+        "kind": "daily",
+        "checked_on": "2026-12-11",
+        "time_zone": "Asia/Shanghai",
+        "trending_url": "https://github.com/trending"
+      },
+      "mode": "read_only"
+    },
     "zeux/meshoptimizer": {
       "repository_url": "https://github.com/zeux/meshoptimizer",
       "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/MESHOPTIMIZER-LOD-SEAMS.md",
