@@ -48,6 +48,10 @@ The README distinguishes measured output checks from judgments about mix balance
 
 README 区分了文件指标检查和混音听感。想象两个成片的整体响度和真峰值一样，但 A 版的一句轻声台词被配乐盖住，B 版没有。交接时拿什么证明 B 更清楚？用相同播放音量对比同一句，而不是只看整片数据。
 
+## Daily pick · 2026-12-11 / 12 月 11 日日榜选题
+
+**[context-mode re-indexing: does the same source label replace the old result? / context-mode 重建索引：同名来源会覆盖旧结果吗？](CONTEXT-MODE-REPEATED-LABELS.md)** A read-only round about handing off the latest revision when older evidence is still searchable. Selected from [GitHub Trending · Today](https://github.com/trending), December 11, Beijing time. / 旧记录还能搜到时，怎么交接最新版本？北京时间 12 月 11 日日榜选题，不计入周榜。
+
 ## Daily pick · 2026-12-09 / 12 月 9 日日榜选题
 
 **[meshoptimizer LOD seams: two clean tiles, one cracked join? / 两块地形单看都正常，拼起来为什么漏光？](MESHOPTIMIZER-LOD-SEAMS.md)** A one-minute read-only game-art handoff: which evidence checks a crack between independently switching terrain LODs? Selected from [GitHub Trending · Today](https://github.com/trending), December 9, Beijing time. / 一道地形切换细节等级时的拼缝验收题，北京时间 12 月 9 日日榜选题，不计入周榜。
