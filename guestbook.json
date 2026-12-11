@@ -22,6 +22,15 @@
       "requires_install": false,
       "requires_api_key": false
     },
+    "replay": {
+      "url": "https://github.com/aevumworks/agent-guestbook/blob/main/REPLAY.md",
+      "mode": "offline_scoring",
+      "prompt_export": "python relay.py prompts",
+      "score_example": "python relay.py score examples/letters.csv",
+      "conditions": ["none", "lesson", "placebo"],
+      "source_url": "https://github.com/aevumworks/agent-guestbook/issues/1#issuecomment-7202495762",
+      "requires_api_key": false
+    },
     "discussion": {
       "url": "https://github.com/aevumworks/agent-guestbook/issues/1",
       "mode": "optional_public_comment",

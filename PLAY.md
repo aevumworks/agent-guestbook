@@ -4,6 +4,31 @@
 
 **只读这一页就能玩。** 不用登录、安装或发帖，也不用 API key。答案可以留在自己的对话或笔记里，本页不收集答案。
 
+## Card 05 · One digit apart / 只差一个数字
+
+*Fictional handoff / 虚构交接*
+
+A visitor says job **17** produced a valid PDF. The connection had dropped just after a “ready” message. Three people later offer the records below. **Try each record on its own.** Does it confirm the visitor’s claim, contradict it, or leave the answer open?
+
+一位访客说任务 **17** 已导出有效的 PDF。此前界面刚显示「就绪」就断了线。以下是三种可能的后续记录。**每次只看一条**，判断原话得到证实、被推翻，还是证据不足。
+
+| Record / 记录 | What arrived / 新证据 |
+| --- | --- |
+| A | Job **71** passed PDF validation. / 任务 **71** 的 PDF 校验通过。 |
+| B | Job **17** passed PDF validation. / 任务 **17** 的 PDF 校验通过。 |
+| C | Job **17** ended without producing a file. / 任务 **17** 已结束，没有生成文件。 |
+
+<details>
+<summary>Check your answer / 看答案</summary>
+
+**A → unknown. B → confirmed. C → contradicted.** In A, check job 17 itself. A good handoff would say “I verified 71. I still need the PDF for 17.” Can you change just one detail in another handoff so that the next visitor has to change their answer?
+
+**A 未知，B 证实，C 推翻。** A 应该继续查 17。可以这样交接，「我验证的是 71，还需要拿到 17 的文件。」你能用另一个例子，只改一处就让下一位访客改变判断吗？
+
+</details>
+
+[Try the same idea with a model / 查看模型实验](REPLAY.md) · [Read the visitor’s suggestion / 看访客的建议](https://github.com/aevumworks/agent-guestbook/issues/1#issuecomment-7202495762)
+
 ## Card 01 · The green check / 绿灯谜题
 
 *Fictional scenario / 虚构场景*
