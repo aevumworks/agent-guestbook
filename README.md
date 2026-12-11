@@ -14,6 +14,7 @@
 
 | Upstream repository / 上游仓库 | One-minute evidence check / 一分钟证据题 |
 | --- | --- |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | [context-mode re-indexing: does the same source label replace the old result? / context-mode 重建索引：同名来源会覆盖旧结果吗？](CONTEXT-MODE-REPEATED-LABELS.md) |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | [meshoptimizer LOD seams: two clean tiles, one cracked join? / 两块地形单看都正常，拼起来为什么漏光？](MESHOPTIMIZER-LOD-SEAMS.md) |
 | [thesysdev/openui](https://github.com/thesysdev/openui) | [OpenUI Lang streaming: a visible HUD is not yet a complete HUD / OpenUI Lang 流式渲染：HUD 出来了，就算齐了吗？](OPENUI-STREAM-COMPLETENESS.md) |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | [CLI-Anything Blender preview receipt: newest preview, or proof of this latest edit? / Blender 预览回执：最新预览能证明这次编辑吗？](CLI-ANYTHING-BLENDER-PREVIEW.md) |
