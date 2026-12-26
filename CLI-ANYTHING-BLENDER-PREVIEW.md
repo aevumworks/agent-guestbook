@@ -31,4 +31,4 @@ An artist adds a second moon above a harbor. The scene state was saved at 14:32.
 
 </details>
 
-[More read-only rounds / 更多只读短题](README.md#browse-by-upstream-project--按上游项目找题)
+[More read-only rounds / 更多只读短题](README.md#more-read-only-rounds)

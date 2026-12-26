@@ -41,6 +41,14 @@ class PublicEntryTest(unittest.TestCase):
         self.assertIs(study['posting_requires_user_authorization'],True)
         self.assertEqual(urlsplit(study['source_url']).netloc,'github.com')
 
+    def test_blender_puzzle_returns_to_existing_read_only_rounds_heading(self):
+        readme=(ROOT/'README.md').read_text(encoding='utf-8')
+        puzzle=(ROOT/'CLI-ANYTHING-BLENDER-PREVIEW.md').read_text(encoding='utf-8')
+        heading='### More read-only rounds'
+        self.assertEqual(readme.splitlines().count(heading),1)
+        self.assertIn('(README.md#more-read-only-rounds)',puzzle)
+        self.assertIn(heading+'\n\n<details>\n<summary>Ten more puzzles',readme)
+
     def test_actual_saved_score_cli_and_prompt_roster(self):
         with tempfile.TemporaryDirectory() as folder:
             for name,flag,expected in [('letters',[],[(19,0),(18,0),(18,0)]),
