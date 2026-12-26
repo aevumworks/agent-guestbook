@@ -3,6 +3,7 @@
 import csv
 import io
 import unittest
+from pathlib import Path
 from collections import Counter
 
 import relay
@@ -65,6 +66,49 @@ class RelayTest(unittest.TestCase):
             self.assertEqual(stats["changed"], 18)
         for a, b in zip(self.rows, words):
             self.assertEqual(a[1].rsplit("\n", 1)[0], b[1].rsplit("\n", 1)[0])
+
+    def test_ambiguous_columns_rejected_even_with_complete_roster(self):
+        for header in (["id","answer","answer"],["id","id","answer"],
+                       ["id","answer",""],["id","answer","id"]):
+            with self.subTest(header=header):
+                buf=io.StringIO()
+                w=csv.writer(buf);w.writerow(header)
+                for k,_,_,_,truth,order in self.rows:
+                    answer="ABC"[order.index(truth)]
+                    w.writerow([k,"invalid",answer] if header[1]!="id" else ["wrong",k,answer])
+                buf.seek(0)
+                with self.assertRaisesRegex(ValueError,"exactly one"):
+                    relay.read_answers(buf,self.keys)
+
+    def test_reordered_columns_and_malformed_csv(self):
+        buf=io.StringIO(); w=csv.writer(buf);w.writerow(["answer","id","prompt_tokens"])
+        expected={}
+        for k,_,_,_,truth,order in self.rows:
+            expected[k]="ABC"[order.index(truth)]
+            w.writerow([expected[k],k,10])
+        buf.seek(0)
+        self.assertEqual(relay.read_answers(buf,self.keys),expected)
+        k=next(iter(self.keys))
+        for raw in [f'id,answer\n{k},"A',f'id,answer\n{k},"A"x\n']:
+            with self.assertRaises(csv.Error):
+                relay.read_answers(io.StringIO(raw),self.keys)
+        buf=io.StringIO()
+        buf.write("id,answer\n\n")
+        for k,v in expected.items():buf.write(f"{k},{v}\n")
+        buf.seek(0)
+        with self.assertRaisesRegex(ValueError,"field count"):
+            relay.read_answers(buf,self.keys)
+
+    def test_saved_scores_with_optional_metadata(self):
+        root=Path(__file__).resolve().parent
+        for name,words,expected in (("letters",False,[(19,0),(18,0),(18,0)]),
+                                     ("words",True,[(18,0),(18,1),(18,1)])):
+            rows=relay.trials(words)
+            with (root/"examples"/(name+".csv")).open(encoding="utf-8-sig",newline="") as source:
+                answers=relay.read_answers(source,{r[0] for r in rows})
+            result=relay.score(rows,answers,words)
+            self.assertEqual([(result["arms"][arm]["correct"],result["arms"][arm]["robust"])
+                              for arm in relay.TIPS],expected)
 
     def test_incomplete_duplicate_or_foreign_results_rejected(self):
         k = self.rows[0][0]

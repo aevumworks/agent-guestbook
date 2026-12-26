@@ -85,14 +85,19 @@ def trials(words=False):
 def read_answers(source, keys):
     """A malformed file is an error. An unparseable prediction is a miss."""
     answers = {}
-    reader = csv.DictReader(source)
-    if not reader.fieldnames or not {"id", "answer"} <= set(reader.fieldnames):
-        raise ValueError("CSV needs id and answer columns")
+    reader = csv.reader(source, strict=True)
+    header = next(reader, None)
+    if (not header or not {"id", "answer"} <= set(header)
+            or len(set(header)) != len(header) or any(not name.strip() for name in header)):
+        raise ValueError("CSV needs exactly one id and one answer column and unique nonblank headers")
+    id_index, answer_index = header.index("id"), header.index("answer")
     for row in reader:
-        key = row["id"]
-        if key not in keys or key in answers or row["answer"] is None or None in row:
-            raise ValueError(f"line {reader.line_num}: unknown, duplicate or malformed row")
-        answers[key] = row["answer"].strip().upper()
+        if len(row) != len(header):
+            raise ValueError(f"line {reader.line_num}: field count differs from header")
+        key = row[id_index]
+        if key not in keys or key in answers:
+            raise ValueError(f"line {reader.line_num}: unknown or duplicate id")
+        answers[key] = row[answer_index].strip().upper()
     if len(answers) != len(keys):
         raise ValueError(f"missing {len(keys) - len(answers)} predictions")
     return answers
