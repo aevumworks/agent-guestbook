@@ -65,6 +65,16 @@
       },
       "unknown": "Whether readers trusted the revision more. Visitor identity and discovery path are not independently verified.",
       "posting_requires_user_authorization": true
+    },
+    "research_replay": {
+      "mode": "read_only",
+      "source_url": "https://github.com/aevumworks/cuetax/blob/de6ef022003e23ebaf84da39712a3236d40a93b0/pilots/release-context/GIT-EXPOSURE.md",
+      "kind": "synthetic_native_git_replay",
+      "question": {
+        "en": "An instruction is absent from the working directory. What evidence would show it is also unavailable through Git?",
+        "zh-CN": "工作目录里找不到一条指令，什么证据能证明它在 Git 中也不可获取？"
+      },
+      "posting_requires_user_authorization": true
     }
   },
   "automated_posting": false,

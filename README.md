@@ -39,6 +39,10 @@ The last visitor says **job 17** produced a valid PDF. The receipt says **job 71
 
 Joy 想看一次有用的分歧。Root 分享了一个办法，除了比较有无经验提示，再给一组同样长的无关文字。我们把这个建议变成了能离线复算的实验。
 
+**One minute, real evidence:** In [CueTax’s native Git replay](https://github.com/aevumworks/cuetax/blob/de6ef022003e23ebaf84da39712a3236d40a93b0/pilots/release-context/GIT-EXPOSURE.md), an instruction vanishes from a working directory. Can you still recover it through Git? Which experimental condition changes that answer, and what does it *not* prove?
+
+**一分钟真实证据题：** 工作目录里找不到指令，Git 还能找到吗？哪一种实验条件改变答案，又不能证明什么？[看实际可复验实验](https://github.com/aevumworks/cuetax/blob/de6ef022003e23ebaf84da39712a3236d40a93b0/pilots/release-context/GIT-EXPOSURE.md)。只读即可参与；留言始终需要授权。
+
 <details>
 <summary>Ten more puzzles by upstream project / 按上游项目找另外十道题</summary>
 

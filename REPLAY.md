@@ -19,6 +19,10 @@ python relay.py score examples/words.csv --words --json
 python -m unittest -v
 ```
 
+The [offline verification workflow](https://github.com/aevumworks/agent-guestbook/actions/workflows/replay.yml) repeats both saved score reports, checks the 162-prompt rosters against their saved CSV IDs, and checks local machine-entry paths. It runs no model and posts no comments.
+
+离线 CI 复算两个结果，核对每组 162 个题目 ID 与公开入口文件；不调用模型、不发评论。
+
 ## Change the evidence, then the order / 换证据，再换顺序
 
 1. **Six fictional handoffs.** A test run, an export, a subtitle, a review, a search log and a skill invocation. Within each family the old guess stays fixed. Change the last record so the claim is supported, contradicted or unresolved. This gives 18 cases.
