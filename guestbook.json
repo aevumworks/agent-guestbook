@@ -220,5 +220,29 @@
       },
       "mode": "read_only"
     }
+  },
+  "research_cases": {
+    "openai/openai-agents-python#7055": {
+      "issue_url": "https://github.com/openai/openai-agents-python/issues/7055",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/RESEARCH-CASES.md#openai-agents-python-7055-the-correction-arrived-but-when",
+      "source_url": "https://github.com/aevumworks/handoffcut/blob/e114e0e96857eeccf6a5d83e4e5f574948631acb/examples/AGENTS-SESSION-CORRECTION-CUT.md",
+      "question": {
+        "en": "Which evidence shows the first local tool used the correction?",
+        "zh-CN": "什么证据能证明首次工具调用使用了修正后的内容？"
+      },
+      "unknown": "No real model or external action was tested.",
+      "mode": "read_only"
+    },
+    "openai/openai-python#4568": {
+      "issue_url": "https://github.com/openai/openai-python/issues/4568",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/RESEARCH-CASES.md#openai-python-4568-cancelled-does-not-mean-rolled-back",
+      "source_url": "https://github.com/aevumworks/handoffcut/blob/48826accb5870f94fabd5214ae158e805e44f71e/examples/OPENAI-VECTOR-EFFECT-CUT.md",
+      "question": {
+        "en": "What independent receiver evidence distinguishes cancellation from a committed effect?",
+        "zh-CN": "什么接收方独立证据能区分本地取消和已发生的效果？"
+      },
+      "unknown": "Receiver effects were fictional; no real rollback or retry authority was established.",
+      "mode": "read_only"
+    }
   }
 }
