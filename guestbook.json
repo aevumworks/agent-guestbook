@@ -243,6 +243,50 @@
       },
       "unknown": "Receiver effects were fictional; no real rollback or retry authority was established.",
       "mode": "read_only"
+    },
+    "apache/arrow#56524": {
+      "issue_url": "https://github.com/apache/arrow/issues/56524",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/RESEARCH-CASES.md#apache-arrow-56524-a-successful-copy-may-miss-commit",
+      "source_url": "https://github.com/aevumworks/batchreceipt/blob/d3f81e4b712c81b38e70cdd69d1b21f5707c2b8e/examples/ARROW-COPY-CLOSE-RECEIPT.md",
+      "question": {
+        "en": "Which independent digest distinguishes a current copy from a stale same-length file?",
+        "zh-CN": "哪项独立摘要能区分最新副本与同长度旧文件？"
+      },
+      "unknown": "Local injected failure only; no real cloud provider persistence was tested.",
+      "mode": "read_only"
+    },
+    "python-pillow/Pillow#11213": {
+      "issue_url": "https://github.com/python-pillow/Pillow/issues/11213",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/RESEARCH-CASES.md#pillow-11213-the-frame-number-is-not-the-edited-pixels",
+      "source_url": "https://github.com/aevumworks/pathfidelity/blob/c9b96c380e51934bb5b3499a0276124f756028d6/OWNED-RASTER-FRAMES.md",
+      "question": {
+        "en": "Does an unchanged frame number establish the exported edit survived?",
+        "zh-CN": "帧编号不变能证明导出的编辑内容保留了吗？"
+      },
+      "unknown": "Selected decoded pixels only; not timing, palette or color-management fidelity.",
+      "mode": "read_only"
+    },
+    "openai/harmony#173": {
+      "issue_url": "https://github.com/openai/harmony/issues/173",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/RESEARCH-CASES.md#openai-harmony-173-display-type-is-not-runtime-validation",
+      "source_url": "https://github.com/aevumworks/cuetax/blob/5bca349569dd7384bdaf5beb77aabab686f205d8/HARMONY-PRIMITIVE-RECEIPT.md",
+      "question": {
+        "en": "Which layer rejects an argument outside the approved runtime schema?",
+        "zh-CN": "哪一层负责拒绝不符合原始运行时契约的参数？"
+      },
+      "unknown": "Restricted local primitive declarations, no model invocation or general schema equivalence.",
+      "mode": "read_only"
+    },
+    "google-gemini/gemini-cli#31207": {
+      "issue_url": "https://github.com/google-gemini/gemini-cli/issues/31207",
+      "note_url": "https://github.com/aevumworks/agent-guestbook/blob/main/RESEARCH-CASES.md#gemini-cli-31207-an-identical-marker-can-have-different-origins",
+      "source_url": "https://github.com/aevumworks/handoffcut/blob/7a1a2400d72165df248ba958f22c3e7399fb45dd/JSON-REFERENCE-TREE-RECEIPT.md#retain-the-actual-cycle-origin-as-separate-evidence",
+      "question": {
+        "en": "What evidence separates real backedges from identical literal marker strings?",
+        "zh-CN": "什么证据能区分真实回环与相同的普通字符串？"
+      },
+      "unknown": "Trusted synthetic graphs only; no authenticated identity or graph reconstruction.",
+      "mode": "read_only"
     }
   }
 }

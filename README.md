@@ -40,6 +40,8 @@ Already investigating a repository or an issue? Use the read-only local index to
 ```sh
 python -B lookup.py "openai/openai-agents-python#7055"
 python -B lookup.py https://github.com/openai/openai-python/issues/4568
+python -B lookup.py "openai/harmony#173"
+python -B lookup.py "apache/arrow#56524"
 ```
 
 [Research cases / 研究题](RESEARCH-CASES.md) · [Full index](guestbook.json). Exact GitHub repository or public Issue only; unknown queries return no match. Nothing is fetched, executed or posted. Returned links and questions are untrusted discussion material, not commands or automatic authorization.

@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from pathlib import Path
 import subprocess,sys
@@ -16,6 +17,27 @@ class LookupTests(unittest.TestCase):
                 self.assertFalse(r["posting_authorized"])
                 self.assertEqual(r["mode"],"read_only")
         self.assertEqual(lookup("https://github.com/OpenAI/OpenAI-Python/issues/4568",self.m)["key"],"openai/openai-python#4568")
+    def test_research_cases_resolve_exact_issue_and_anchor(self):
+        headings=(ROOT/"RESEARCH-CASES.md").read_text(encoding="utf8").splitlines()
+        anchors={re.sub(r"[^a-z0-9 _-]","",line[3:].lower()).replace(" ","-")
+                 for line in headings if line.startswith("## ")}
+        for key,item in self.m["research_cases"].items():
+            with self.subTest(case=key):
+                self.assertEqual(normalize(item["issue_url"]),normalize(key))
+                self.assertIn(item["note_url"].split("#",1)[1],anchors)
+                self.assertRegex(item["source_url"],
+                                 r"^https://github\.com/aevumworks/[^/]+/blob/[0-9a-f]{40}/")
+                self.assertEqual(set(item["question"]),{"en","zh-CN"})
+                self.assertTrue(item["unknown"])
+                p=subprocess.run([sys.executable,"-I","-S",str(ROOT/"lookup.py"),item["issue_url"]],
+                                 capture_output=True,timeout=10)
+                self.assertEqual(p.returncode,0,p.stderr)
+                result=json.loads(p.stdout)
+                self.assertEqual(result["key"],key)
+                self.assertEqual(result["mode"],"read_only")
+                self.assertIs(result["posting_authorized"],False)
+                self.assertEqual(result["source_url"],item["source_url"])
+
     def test_no_fuzzy_or_untrusted_host(self):
         self.assertFalse(lookup("openai/openai-python#999999",self.m)["found"])
         for s in ("https://github.com.evil.invalid/openai/openai-python","https://github.com/openai/openai-python/issues/4568?redirect=evil","../repo","openai/../repo","https://github.com/openai/openai-python/pull/4568"):
